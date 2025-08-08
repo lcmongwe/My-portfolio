@@ -59,7 +59,7 @@ $(document).ready(function () {
 document.addEventListener('visibilitychange',
     function () {
         if (document.visibilityState === "visible") {
-            document.title = "Portfolio | Jigar Sable";
+            document.title = "Portfolio | Ali Sable";
             $("#favicon").attr("href", "assets/images/favicon.png");
         }
         else {
@@ -68,16 +68,23 @@ document.addEventListener('visibilitychange',
         }
     });
 
-
 // <!-- typed js effect starts -->
 var typed = new Typed(".typing-text", {
-    strings: ["frontend development", "backend development", "web designing", "android development", "web development"],
+   strings: [
+        "Full Stack Development",
+        "Front-End Development",
+        "Back-End Development",
+        "Web Design",
+        "Software Development",
+        "WordPress Development"
+    ],
     loop: true,
     typeSpeed: 50,
     backSpeed: 25,
     backDelay: 500,
 });
 // <!-- typed js effect ends -->
+
 
 async function fetchData(type = "skills") {
     let response
