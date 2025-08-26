@@ -1,71 +1,31 @@
 [
   {
-    "name": "LinkNamali.ke",
+    "name": "LinkNaMali.ke",
     "desc": "A React-driven property marketplace that empowers users to list, search, and manage vacation rentals and investments along Kenya’s coast, complete with advanced filters and interactive map views.",
     "image": "project1",
     "category": "web",
     "links": {
       "view": "https://linknamali.ke/",
-      "code": "https://github.com/Alimah12/Linknamali.ke.git"
+      "code": ""
     }
   },
   {
-    "name": "KenyaCoastal.com (Web)",
-    "desc": "A headless WordPress core with React subdomains, showcasing hand-picked accommodations, travel guides, and curated coastal adventures via the WP REST API for lightning-fast page loads.",
-    "image": "project2",
+    "name": "Undugu",
+    "desc": "Unite SME owners to pool resources, invest, and grow through table banking and loan access. Successfully transformed the investment culture of SMEs in Kenya, prioritizing community interests.",
+    "image": "undugu",
     "category": "web",
     "links": {
-      "view": "https://kenyacoastal.com/",
-      "code": "https://github.com/Alimah12/Kenyacoastal_App.git"
-    }
-  },
-  {
-    "name": "KenyaCoastal (App)",
-    "desc": "A native mobile app for KenyaCoastal.com, currently under development, to provide a seamless mobile experience for finding coastal stays and experiences.",
-    "image": "project4",
-    "category": "android",
-    "links": {
-      "view": "#",
-      "code": "https://github.com/Alimah12/Kenyacoastal_App.git"
-    }
-  },
-  {
-    "name": "Nancy Grocery",
-    "desc": "A React-powered e-commerce subdomain on KenyaCoastal, connecting Diani residents with local farmers for farm-fresh fruits and vegetables, complete with product catalogs, cart workflows, and real-time delivery tracking.",
-    "image": "project3",
-    "category": "web",
-    "links": {
-      "view": "https://nancy-grocery.kenyacoastal.com/",
-      "code": "https://github.com/Alimah12/nancy_grocery.git"
-    }
-  },
-  {
-    "name": "AI-Powered Crop Guardian",
-    "desc": "Led a visionary team to craft an expert system that pinpoints crop diseases and prescribes real-time remedies. Honored with Second Runner-Up at the KNBS Kenya Inter-University Hackathon, Nairobi (Dec 2024).",
-    "image": "activity1",
-    "category": "achievement",
-    "links": {
-      "view": "#",
+      "view": "https://www.unduguvero.com/",
       "code": "#"
     }
   },
   {
-    "name": "6th Multidisciplinary Conference Showcase",
-    "desc": "Presented our Smart Agriculture Expert System during the 6th Multidisciplinary Conference & Innovation Week at the Technical University of Mombasa to CS Joho, demonstrating live diagnostics and solution insights.",
-    "image": "activity2",
-    "category": "achievement",
+    "name": "SchoolTry",
+    "desc": "All in one school and learning management system, leveraging modern technology to streamline education by automating school processes and learning experience for the students.",
+    "image": "schooltry",
+    "category": "web",
     "links": {
-      "view": "#",
-      "code": "#"
-    }
-  },
-  {
-    "name": "Pwani Innovation Week Alumnus",
-    "desc": "Graduated from a rigorous 3-month entrepreneurship accelerator at Pwani Innovation Week 2025 by KIEEP SKIES, mastering lean startup methods and pitch-crafting.",
-    "image": "activity3",
-    "category": "achievement",
-    "links": {
-      "view": "#",
+      "view": "https://schooltry.com/",
       "code": "#"
     }
   }

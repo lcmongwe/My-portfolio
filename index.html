@@ -1,42 +1,243 @@
-<!--Start of Tawk.to Script-->
-<script type="text/javascript">
-var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
-(function(){
-var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
-s1.async=true;
-s1.src='https://embed.tawk.to/6895fba47a363719241071cf/1j24ttvn6';
-s1.charset='UTF-8';
-s1.setAttribute('crossorigin','*');
-s0.parentNode.insertBefore(s1,s0);
-})();
-</script>
-<!--End of Tawk.to Script-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="keywords" content="Ali sable, portfolio, Ali, full stack dev, personal portfolio lifecodes, portfolio design, portfolio website, personal portfolio" />
-    <meta name="description" content="Welcome to Ali's Portfolio. Full-Stack Web Developer and Android App Developer" />
-    <!-- Custom CSS -->
+    <meta name="keywords" content="Lucy Masika Mongwe, portfolio, Lucy, full stack dev, personal portfolio, portfolio design, portfolio website, personal portfolio" />
+    <meta name="description" content="Welcome to Lucy's Portfolio. Full-Stack Web Developer and Computer Scientist" />
     <link rel="stylesheet" href="./assets/css/style.css">
-    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <!-- Favicon -->
     <link id='favicon' rel="shortcut icon" href="./assets/images/hero.jpeg" type="image/x-png">
-    <title>Portfolio | Ali Malala</title>
+    <title>Portfolio | Lucy Masika Mongwe</title>
+    <style>
+        :root {
+            --primary: #ff4757;
+            --secondary: #5352ed;
+            --accent: #ffa502;
+            --dark: #2f3542;
+            --light: #f1f2f6;
+            --black: #000;
+            --white: #fff;
+            --border: .1rem solid rgba(255,255,255,0.2);
+            --box-shadow: 0 .5rem 1.5rem rgba(0,0,0,0.2);
+        }
+        
+        html {
+            font-size: 62.5%;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+            scroll-padding-top: 6rem;
+        }
+
+        body {
+            background: var(--light);
+            color: var(--dark);
+        }
+
+        .home {
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--primary) 100%);
+            color: var(--white);
+        }
+
+        .about {
+            background: var(--light);
+        }
+
+        .skills {
+            background: linear-gradient(135deg, var(--accent) 0%, #ff6348 100%);
+            color: var(--white);
+        }
+
+        .education {
+            background: var(--light);
+        }
+
+        .work {
+            background: linear-gradient(135deg, var(--secondary) 0%, #3742fa 100%);
+            color: var(--white);
+        }
+
+        .experience {
+            background: var(--light);
+        }
+        
+        .contact {
+            background: linear-gradient(135deg, var(--primary) 0%, #ff6b81 100%);
+            color: var(--white);
+        }
+
+        .footer {
+            background: var(--dark);
+            color: var(--white);
+        }
+        
+        .footer .box-container .box p {
+            color: #ccc;
+        }
+        
+        .footer .box-container .box a {
+            color: #ccc;
+        }
+        
+        .footer .box-container .box a:hover {
+            color: var(--accent);
+        }
+        
+        .footer .credit {
+            background: #1e272e;
+            color: #ccc;
+        }
+        
+        .footer .credit a {
+            color: var(--accent);
+        }
+        
+        .home .content h2 span {
+            color: var(--accent);
+        }
+
+        .home .content .btn {
+            background: var(--accent);
+            color: var(--dark);
+        }
+        
+        .home .content .btn:hover {
+            background: var(--dark);
+            color: var(--accent);
+        }
+        
+        .home .socials ul li a {
+            color: var(--white);
+            background: rgba(255,255,255,0.1);
+        }
+        
+        .home .socials ul li a:hover {
+            color: var(--accent);
+            background: var(--white);
+        }
+        
+        .about .content .Alibtn .btn {
+            background: var(--primary);
+            color: var(--white);
+        }
+        
+        .about .content .Alibtn .btn:hover {
+            background: var(--secondary);
+            color: var(--white);
+        }
+
+        .heading {
+            color: var(--dark);
+        }
+        
+        .heading i {
+            color: var(--primary);
+        }
+        
+        .heading span {
+            color: var(--primary);
+        }
+        
+        .skills .heading {
+            color: var(--white);
+        }
+        
+        .skills .heading span {
+            color: var(--accent);
+        }
+
+        .education .box-container .box .content h3 {
+            color: var(--secondary);
+        }
+        
+        .work .heading {
+            color: var(--white);
+        }
+        
+        .work .heading span {
+            color: var(--accent);
+        }
+        
+        .work .viewall .btn {
+            background: var(--accent);
+            color: var(--dark);
+        }
+        
+        .work .viewall .btn:hover {
+            background: var(--dark);
+            color: var(--accent);
+        }
+
+        .contact .heading {
+            color: var(--white);
+        }
+        
+        .contact .heading span {
+            color: var(--accent);
+        }
+        
+        .contact .content .button-area button {
+            background: var(--accent);
+            color: var(--dark);
+        }
+        
+        .contact .content .button-area button:hover {
+            background: var(--dark);
+            color: var(--accent);
+        }
+        
+        .experience .heading span {
+            color: var(--primary);
+        }
+        
+        .timeline .container .content {
+            background: var(--white);
+            box-shadow: var(--box-shadow);
+            border-left: 4px solid var(--primary);
+        }
+        
+        .timeline .container .content .tag {
+            background: var(--primary);
+            color: var(--white);
+        }
+        
+        .timeline .container .content .desc h3 {
+            color: var(--secondary);
+        }
+        
+        header {
+            background: var(--dark);
+        }
+        
+        header .logo {
+            color: var(--white);
+        }
+        
+        header .logo:hover {
+            color: var(--accent);
+        }
+        
+        header .navbar ul li a {
+            color: var(--white);
+        }
+        
+        header .navbar ul li a:hover,
+        header .navbar ul li a.active {
+            color: var(--accent);
+            border-bottom: 2px solid var(--accent);
+        }
+        
+        #menu {
+            color: var(--white);
+        }
+
+    </style>
 </head>
 <body oncontextmenu="return false">
 
-<!-- pre loader -->
-<!-- <div class="loader-container">
-  <img draggable="false" src="./assets/images/preloader.gif" alt="">
-</div> -->
-
-<!-- navbar starts -->
 <header>
-        <a href="/" class="logo"><i class="fab fa-node-js"></i> Ali</a>
+        <a href="/" class="logo"><i class="fab fa-node-js"></i> Lucy</a>
 
         <div id="menu" class="fas fa-bars"></div>
         <nav class="navbar">
@@ -51,23 +252,19 @@ s0.parentNode.insertBefore(s1,s0);
             </ul>
         </nav>
 </header>
-<!-- navbar ends -->
-
-
-<!-- hero section starts -->
 <section class="home" id="home">
     <div id="particles-js"></div>
 
     <div class="content">
-    <h2>Hi There,<br/> I'm Ali <span>Malala</span></h2>
+    <h2>Hi There,<br/> I'm Lucy <span>Masika Mongwe</span></h2>
     <p>i am into <span class="typing-text"></span></p>
     <a href="#about" class="btn"><span>About Me</span>
       <i class="fas fa-arrow-circle-down"></i>
     </a>
  <div class="socials">
         <ul class="social-icons">
-          <li><a class="linkedin" aria-label="LinkedIn" href="https://linkedin.com/in/malala-ali-99080226p" target="_blank"><i class="fab fa-linkedin"></i></a></li>
-          <li><a class="github" aria-label="GitHub" href="https://github.com/Alimah12" target="_blank"><i class="fab fa-github"></i></a></li>
+          <li><a class="linkedin" aria-label="LinkedIn" href="https://www.linkedin.com/in/lucy-mongwe" target="_blank"><i class="fab fa-linkedin"></i></a></li>
+          <li><a class="github" aria-label="GitHub" href="https://github.com/lcmongwe" target="_blank"><i class="fab fa-github"></i></a></li>
         </ul>
     </div>
     </div>
@@ -75,36 +272,32 @@ s0.parentNode.insertBefore(s1,s0);
     <img draggable="false" class="tilt" src="./assets/images/hero.jpeg" alt="">
 </div>
 </section>
-<!-- hero section ends -->
-
-
-<!-- about section starts -->
 <section class="about" id="about">
     <h2 class="heading"><i class="fas fa-user-alt"></i> About <span>Me</span></h2>
     
     <div class="row">
 
     <div class="image">
-        <img draggable="false" class="tilt" src="./assets/images/me.jpeg" alt="">
+        <img draggable="false" class="tilt" src="./assets/images/hero.jpeg" alt="">
     </div>
    <div class="content">
-        <h3>I'm Ali Malala</h3>
+        <h3>I'm Lucy Masika Mongwe</h3>
         <span class="tag"> Full Stack Developer</span>
         
    <p>
-  Enthusiastic and dedicated graduate in Mathematics (Statistics option) and Computer Science. Possesses a strong foundation in mathematics and computer science principles, coupled with hands-on experience in web design, software development, and project management. Proven ability to collaborate effectively in teams to deliver innovative solutions in technology-driven environments.
+  A computer scientist and full-stack web developer specializing in programming and database management. Proven project management skills with a history of optimizing processes and leading cross-functional teams. Expertise in implementing innovative solutions that enhance productivity and operational efficiency. Strong focus on strategic planning, resource allocation, and continuous improvement to drive business success.
 </p>
 
         
         <div class="box-container">
             <div class="box">
-              <p><span> email : </span> malalali100@gmail.com</p>
-              <p><span> place : </span> Mombasa, Kenya</p>
+              <p><span> email : </span> Icmongwe@gmail.com</p>
+              <p><span> place : </span> Nairobi, Kenya</p>
             </div>
         </div>
         
         <div class="Alibtn">
-    <a href="https://drive.google.com/file/d/1gV4buK7NIzMMlofzR9jM8FK7Gzqn3kls/view?usp=drivesdk" target="_blank" class="btn" style="font-size: 1.5rem; padding: 1rem 2rem;"><span>Resume</span>
+    <a href="LUCY_MASIKAMONGWE_CV1.pdf" target="_blank" class="btn" style="font-size: 1.5rem; padding: 1rem 2rem;"><span>Resume</span>
         <i class="fas fa-arrow-right"></i>
     </a>
 </div>
@@ -112,30 +305,100 @@ s0.parentNode.insertBefore(s1,s0);
     </div>
     </div>
 </section>
-<!-- about section ends -->
-
-<!-- skills section starts -->
 <section class="skills" id="skills">
 
     <h2 class="heading"><i class="fas fa-laptop-code"></i> Skills & <span>Abilities</span></h2>
 
     <div class="container">
           <div class="row" id="skillsContainer">
-
-            <!-- <div class="bar">
+            <div class="bar">
               <div class="info">
-                <img src="https://img.icons8.com/color/48/000000/adobe-xd.png"/>
-                <span>AdobeXD</span>
+                <span>HTML & CSS</span>
               </div>
-            </div> -->
-
+            </div>
+            <div class="bar">
+              <div class="info">
+                <span>MySQL</span>
+              </div>
+            </div>
+            <div class="bar">
+              <div class="info">
+                <span>API integration</span>
+              </div>
+            </div>
+            <div class="bar">
+              <div class="info">
+                <span>Python programming</span>
+              </div>
+            </div>
+            <div class="bar">
+              <div class="info">
+                <span>JavaScript development</span>
+              </div>
+            </div>
+            <div class="bar">
+              <div class="info">
+                <span>Django framework</span>
+              </div>
+            </div>
+            <div class="bar">
+              <div class="info">
+                <span>Angular framework</span>
+              </div>
+            </div>
+            <div class="bar">
+              <div class="info">
+                <span>React library</span>
+              </div>
+            </div>
+            <div class="bar">
+              <div class="info">
+                <span>Web design principles</span>
+              </div>
+            </div>
+            <div class="bar">
+              <div class="info">
+                <span>Networking fundamentals</span>
+              </div>
+            </div>
+            <div class="bar">
+              <div class="info">
+                <span>Decision making</span>
+              </div>
+            </div>
+            <div class="bar">
+              <div class="info">
+                <span>Strategic thinking</span>
+              </div>
+            </div>
+            <div class="bar">
+              <div class="info">
+                <span>Analytical skills</span>
+              </div>
+            </div>
+            <div class="bar">
+              <div class="info">
+                <span>Interpersonal relations</span>
+              </div>
+            </div>
+            <div class="bar">
+              <div class="info">
+                <span>Project management</span>
+              </div>
+            </div>
+            <div class="bar">
+              <div class="info">
+                <span>Contract negotiation</span>
+              </div>
+            </div>
+            <div class="bar">
+              <div class="info">
+                <span>Market research methods</span>
+              </div>
+            </div>
       </div>
 </div>
 </section>
-<!-- skills section ends -->
-
-
-<!-- education section starts -->
 <section class="education" id="education">
 
   <h1 class="heading"><i class="fas fa-graduation-cap"></i> My <span>Education</span></h1>
@@ -146,66 +409,57 @@ s0.parentNode.insertBefore(s1,s0);
 
     <div class="box">
         <div class="image">
-        <img draggable="false" src="./assets/images/educat/tum.png" alt="">
+        <img draggable="false" src="./assets/images/educat/moringa.jpeg" alt="">
         </div>
         <div class="content">
-        <h3>BSC. MATHEMATICS AND COMPUTER SCIENCE</h3>
-        <p>Technical University of Mombasa, Kenya</p>
-        <h4>Expected Graduation: Dec 2025</h4>
+        <h3>Software Development</h3>
+        <p>Moringa School</p>
+        <h4>07/2022</h4>
         </div>
     </div>
 
     <div class="box">
       <div class="image">
-      <img draggable="false" src="./assets/images/educat/poroko.jpeg" alt="">
+      <img draggable="false" src="./assets/images/educat/kenyatta.jpeg" alt="">
       </div>
       <div class="content">
-      <h3>Kenya Certificate of Secondary Education (KCSE)</h3>
-      <p>Poroko Friends Secondary School-Kenya</p>
-      <h4>Jan 2017 - Apr 2020</h4>
+      <h3>Bachelor of Science, Computer Science</h3>
+      <p>Kenyatta University</p>
+      <h4>01/2018</h4>
       </div>
     </div>
+    
+    <div class="box">
+      <div class="image">
+      <img draggable="false" src="./assets/images/educat/kenyahigh.jpeg" alt="">
+      </div>
+      <div class="content">
+      <h3>Kenya Certificate of Secondary Education</h3>
+      <p>The Kenya High School</p>
+      <h4>01/2013</h4>
+      </div>
+    </div>
+    
+  
+
 
 </div>
 </section>
-<!-- education section ends -->
-
-
-<!-- work project section starts -->
 <section class="work" id="work">
 
-  <h2 class="heading"><i class="fas fa-laptop-code"></i> Projects <span>Made</span></h2>
+  <h2 class="heading"><i class="fas fa-laptop-code"></i> My <span>Projects</span></h2>
 
   <div class="box-container">
 
-    <!-- <div class="box tilt">
-      <img draggable="false" src="./assets/images/projects/portfolio1.PNG" alt="" />
-      <div class="content">
-        <div class="tag">
-        <h3>Portfolio Website</h3>
-        </div>
-        <div class="desc">
-          <p>Personal portfolio website. Don't need much info about it, just scroll down. You're here only!</p>
-          <div class="btns">
-            <a href="#" class="btn" target="_blank"><i class="fas fa-eye"></i> View</a>
-            <a href="https://github.com/Ali-sable/Portfolio-Website" class="btn" target="_blank">Code <i class="fas fa-code"></i></a>
-          </div>
-        </div>
-      </div>
-    </div> -->
-
-</div>
+    </div>
 
 <div class="viewall">
-  <a href="/projects" class="btn"><span>View All</span>
+  <a href="https://github.com/lcmongwe" class="btn"><span>View All</span>
     <i class="fas fa-arrow-right"></i>
 </a>
 </div>
 
 </section>
-<!-- work project section ends -->
-
-<!-- experience section starts -->
 <section class="experience" id="experience">
 
   <h2 class="heading"><i class="fas fa-briefcase"></i> Experience </h2>
@@ -215,20 +469,22 @@ s0.parentNode.insertBefore(s1,s0);
     <div class="container right">
       <div class="content">
         <div class="tag">
-          
+          <h2>Head of Operations</h2>
         </div>
         <div class="desc">
-            <h3>Software Developer</h3>
-            <p>🗓️ May 2025 - Present</p>
-            <p><strong>Testimonial by Sheila Khavetsa (@Kenyacoastal.com CEO/Founder):</strong> Ali was a pleasure to work with. He understood our requirements perfectly and delivered a website that exceeded our expectations. His skills in both frontend and backend dev are top-notch.
-</p>
+            <h3>SchoolTry Kenya</h3>
+            <p>🗓️ 01/2025 - Current</p>
+            <p>Nairobi, Kenya</p>
             <h4>Responsibilities</h4>
             <ul>
-              <li>Oversee the WordPress CMS architecture for Kenyacoastal.com, ensuring rock-steady core updates, custom post-type configurations, and bulletproof security.</li>
-              <li>Lead the development of headless React subdomain sites—harnessing the WP REST API to deliver blazing-fast, dynamic experiences.</li>
-              <li>Craft bespoke React components and global state management for feature-rich mini-apps (booking widgets, interactive maps, content feeds).</li>
-              <li>Partner with designers and content strategists to translate bold brand visions into immersive, high-performance web experiences.</li>
-              <li>Drive continuous optimization: conduct A/B experiments, fine-tune build pipelines, and implement caching strategies to achieve sub-second response times.</li>
+              <li>Spearheaded all company projects, ensuring seamless operations across departments.</li>
+              <li>Working with lead developers to continuously improve the product and offer technical support.</li>
+              <li>Collaborated with sales, marketing, and development teams to optimize product-market fit.</li>
+              <li>Managed stakeholder and partner relationships to enhance collaboration and trust.</li>
+              <li>Identified potential issues and implemented solutions to maximize efficiency and revenue.</li>
+              <li>Assessed departmental budgets and identified strategies for profitability improvement.</li>
+              <li>Facilitated cross-team learning opportunities aligned with company goals.</li>
+              <li>Supported strategic planning initiatives to drive organizational success.</li>
             </ul>
         </div>
       </div>
@@ -237,17 +493,19 @@ s0.parentNode.insertBefore(s1,s0);
     <div class="container left">
       <div class="content">
         <div class="tag">
-          <h2>Full Stack Developer</h2>
+          <h2>Technical Support Manager</h2>
         </div>
         <div class="desc">
-            <h3>MERIME SPACE (MERIME DEVELOPMENT TEAM)</h3>
-            <p>🗓️ October 2024 - April 2025</p>
-            <p><strong>Testimonial by Andrew Sikudhani (@Merime Space-Linknamali Founder,CEO):</strong> I can’t say enough good things about Ali. He was able to take our complex project requirements and turn them into a seamless, functional website. His problem-solving abilities are outstanding.</p>
+            <h3>SchoolTry Kenya</h3>
+            <p>🗓️ 01/2023 - 12/2024</p>
+            <p>Nairobi, Kenya</p>
             <h4>Responsibilities</h4>
             <ul>
-              <li>Engineered the Admin and Service Provider dashboards for Linknamali.ke, delivering rock-solid user management and seamless workflows.</li>
-              <li>Collaborated with UI/UX designers to craft pixel-perfect layouts and intuitive interactions.</li>
-              <li>Optimized React components and back-end endpoints for peak performance, slashing load times and elevating scalability.</li>
+              <li>Established school accounts for students, parents, teachers, and finance personnel.</li>
+              <li>Lead the technical support team towards delivering exceptional services.</li>
+              <li>Onboarded comprehensive school data into the system efficiently.</li>
+              <li>Troubleshot technical problems to ensure system functionality.</li>
+              <li>Conducted in-depth training sessions for users to enhance overall user experience.</li>
             </ul>
         </div>
       </div>
@@ -256,16 +514,18 @@ s0.parentNode.insertBefore(s1,s0);
     <div class="container right">
       <div class="content">
         <div class="tag">
-          <h2>Software Developer</h2>
+          <h2>Database and Records Assistant</h2>
         </div>
         <div class="desc">
-            <h3>SWAHILIPOT, MOMBASA, KENYA</h3>
-            <p>🗓️ May 2024 - August 2024</p>
+            <h3>Ruiru Sub-County Children's Office</h3>
+            <p>🗓️ 09/2020 - 12/2020</p>
+            <p>Kiambu, Kenya</p>
             <h4>Responsibilities</h4>
             <ul>
-              <li>Revitalized the Pwani Innovation Week 2024 site with on-the-fly updates, ensuring an agile, event-ready web presence.</li>
-              <li>Orchestrated a ground-up redesign of Swahilipot, championing responsive design principles to delight users on any device.</li>
-              <li>Implemented best-in-class accessibility and SEO enhancements, driving increased reach and engagement.</li>
+              <li>Developed and arranged work schedules to meet operational needs.</li>
+              <li>Managed database updates and corrections to maintain data integrity.</li>
+              <li>Executed records management practices for accurate documentation and retrieval.</li>
+              <li>Performed troubleshooting and system maintenance to ensure optimal performance.</li>
             </ul>
         </div>
       </div>
@@ -274,11 +534,20 @@ s0.parentNode.insertBefore(s1,s0);
     <div class="container left">
       <div class="content">
         <div class="tag">
-          <h2>Software Developer</h2>
+          <h2>Innovation Intern</h2>
         </div>
         <div class="desc">
-            <h3>Nancy Grocery</h3>
-            <p><strong>Testimonial by Nancy (@Nancy grocery):</strong> Ali’s expertise in web development is truly impressive. He delivered a robust and scalable solution for our e-commerce site, and our online sales have significantly increased since the launch. He’s a true professional!</p>
+            <h3>MasterCard Labs for financial inclusion</h3>
+            <p>🗓️ 07/2018-08/2018</p>
+            <p>Nairobi, Kenya</p>
+            <h4>Responsibilities</h4>
+            <ul>
+              <li>Managed data for KIONECT project to streamline online stock ordering for SMEs.</li>
+              <li>Facilitated user onboarding and resolved application errors efficiently.</li>
+              <li>Collaborated with developers to enhance app performance for dynamic SME market.</li>
+              <li>Conducted software testing and debugging prior to app launch.</li>
+              <li>Identified challenges in evolving technology landscape and proposed innovative solutions.</li>
+            </ul>
         </div>
       </div>
     </div>
@@ -286,9 +555,6 @@ s0.parentNode.insertBefore(s1,s0);
   </div>
 
 </section>
-<!-- experience section ends -->
-
-<!-- contact section starts -->
 <section class="contact" id="contact">
   
   <h2 class="heading"><i class="fas fa-headset"></i> Get in <span>Touch</span></h2>
@@ -326,16 +592,12 @@ s0.parentNode.insertBefore(s1,s0);
   </div>
   </div>
 </section>
-<!-- contact section ends -->
-
-
-<!-- footer section starts -->
 <section class="footer">
 
   <div class="box-container">
 
       <div class="box">
-          <h3>Ali's Portfolio</h3>
+          <h3>Lucy's Portfolio</h3>
           <p>Thank you for visiting my personal portfolio website. Connect with me over socials. <br/> <br/> Keep Rising 🚀. Connect with me over live chat!</p>
       </div>
 
@@ -351,52 +613,37 @@ s0.parentNode.insertBefore(s1,s0);
 
       <div class="box">
           <h3>contact info</h3>
-          <p> <i class="fas fa-phone"></i>+254 758670721</p>
-          <p> <i class="fas fa-envelope"></i>Malalaali100@gmail.com</p>
-          <p> <i class="fas fa-map-marked-alt"></i>Mombasa, Kenya</p>
+          <p> <i class="fas fa-phone"></i>(+254) 705 338 192</p>
+          <p> <i class="fas fa-envelope"></i>Icmongwe@gmail.com</p>
+          <p> <i class="fas fa-map-marked-alt"></i>Nairobi, Kenya</p>
           <div class="share">
 
-             <a href="https://linkedin.com/in/malala-ali-99080226p" class="fab fa-linkedin" aria-label="LinkedIn" target="_blank"></a>
-<a href="https://github.com/Alimah12" class="fab fa-github" aria-label="GitHub" target="_blank"></a>
-<a href="mailto:malalali100@gmail.com" class="fas fa-envelope" aria-label="Mail" target="_blank"></a>
+             <a href="https://www.linkedin.com/in/lucy-mongwe" class="fab fa-linkedin" aria-label="LinkedIn" target="_blank"></a>
+<a href="https://github.com/lcmongwe" class="fab fa-github" aria-label="GitHub" target="_blank"></a>
+<a href="mailto:Icmongwe@gmail.com" class="fas fa-envelope" aria-label="Mail" target="_blank"></a>
           </div>
       </div>
   </div>
 
-  <h1 class="credit">Designed with <i class="fa fa-heart pulse"></i> by <a href="https://linkedin.com/in/malala-ali-99080226p"> Ali Malala</a></h1>
+  <h1 class="credit">Designed with <i class="fa fa-heart pulse"></i> by <a href="https://www.linkedin.com/in/lucy-mongwe"> Lucy Masika Mongwe</a></h1>
 
 </section>
-<!-- footer section ends -->
-
-
-<!-- scroll top btn -->
 <a href="#home" aria-label="ScrollTop" class="fas fa-angle-up" id="scroll-top"></a>
-<!-- scroll back to top -->
-
-
-<!-- ==== ALL MAJOR JAVASCRIPT CDNS STARTS ==== -->
-<!-- jquery cdn -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
-<!-- typed.js cdn -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.5/typed.min.js" integrity="sha512-1KbKusm/hAtkX5FScVR5G36wodIMnVd/aP04af06iyQTkD17szAMGNmxfNH+tEuFp3Og/P5G32L1qEC47CZbUQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
-<!-- particle.js links -->
 <script src="./assets/js/particles.min.js"></script>
 <script src="./assets/js/app.js"></script>
 
-<!-- vanilla tilt.js links -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js" integrity="sha512-SttpKhJqONuBVxbRcuH0wezjuX+BoFoli0yPsnrAADcHsQMW8rkR84ItFHGIkPvhnlRnE2FaifDOUw+EltbuHg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
-<!-- scroll reveal anim -->
 <script src="https://unpkg.com/scrollreveal"></script>
 
 <script
       type="text/javascript"
       src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"
     ></script>
-
-<!-- ==== ALL MAJOR JAVASCRIPT CDNS ENDS ==== -->
 
 <script src="./assets/js/script.js"></script>
 
