@@ -68,22 +68,7 @@ document.addEventListener('visibilitychange',
         }
     });
 
-// <!-- typed js effect starts -->
-var typed = new Typed(".typing-text", {
-   strings: [
-        "Full Stack Development",
-        "Front-End Development",
-        "Back-End Development",
-        "Web Design",
-        "Software Development",
-        "WordPress Development"
-    ],
-    loop: true,
-    typeSpeed: 50,
-    backSpeed: 25,
-    backDelay: 500,
-});
-// <!-- typed js effect ends -->
+
 
 
 async function fetchData(type = "skills") {
